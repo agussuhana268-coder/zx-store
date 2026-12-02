@@ -77,6 +77,9 @@ export const products = [
     description: 'Nexus Injector adalah sistem optimasi Android yang menggunakan mekanisme system injection untuk menerapkan konfigurasi secara terstruktur ke lingkungan perangkat dan game. Setiap konfigurasi diproses melalui Nexus Engine sebelum di-inject, sehingga pengaturan dapat diterapkan secara terkontrol tanpa mengubah sistem secara permanen. Dirancang untuk memberikan pengalaman gaming yang lebih stabil, responsif, dan optimal sesuai konfigurasi pengguna.',
     features: [
       { name: 'Texture Settings (Grafik Minecraft)', isNew: true },
+      { name: 'Sensitivity X Y', isNew: true },
+      { name: 'Crosshair Settings', isNew: true },
+      { name: 'Texture Tuning (Smooth Grafik)', isNew: true },
       { name: 'Nexus Space', isNew: true },
       { name: 'Nexus XIT Panel', isNew: true },
       'Performance',
